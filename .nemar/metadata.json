@@ -1,0 +1,64 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zhong, Fei": {},
+    "Dong, Yanping": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/x92jnbnj7c",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001349",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001349",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "464 MB (981 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains event-related potential (ERP) EEG recordings examining neural correlates of the interpreter advantage in coordination. It is a BIDS-formatted redistribution of a public Mendeley Data deposit and includes recordings from 3 subjects, about 0.11 hours in total.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "interpreting"
+    },
+    {
+      "term": "coordination"
+    },
+    {
+      "term": "interpreter advantage"
+    }
+  ],
+  "source_hash": "b9d51aba2225ce4f7ac6bfbae622ee4981881fadf4a8a7a52d0d54a90307a4b9"
+}
