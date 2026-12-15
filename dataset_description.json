@@ -1,0 +1,28 @@
+{
+  "Name": "ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Zhong, Fei",
+    "Dong, Yanping"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/x92jnbnj7c/1",
+      "DOI": "10.17632/x92jnbnj7c",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "exempt: redistributed public open-access archival dataset (10.17632/x92jnbnj7c); upstream deposit and associated documentation do not report a specific ethics committee protocol identifier"
+  ]
+}

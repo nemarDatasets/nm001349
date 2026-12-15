@@ -1,0 +1,30 @@
+{
+  "qc_passed": true,
+  "generated_at": "2026-12-15T00:00:00+00:00",
+  "dataset_id": "bids_10.17632_x92jnbnj7c",
+  "dataset_title": "ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)",
+  "modality": "eeg",
+  "n_subjects": 3,
+  "n_recordings": 3,
+  "n_recordings_discovered": 3,
+  "recording_hours": 0.111011,
+  "sampling_frequencies_hz": [
+    250
+  ],
+  "channel_counts": {
+    "min": 1,
+    "max": 1,
+    "median": 1.0,
+    "unique": [
+      1
+    ]
+  },
+  "bad_channel_fraction": 0.0,
+  "corrupt_recordings": 0,
+  "all_nan_recordings": 0,
+  "all_flatline_recordings": 0,
+  "neuralreport_mode": "route_study+validate_study",
+  "neuralreport_verdict": {
+    "verdict": "no_signal_check"
+  }
+}

@@ -1,0 +1,4 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Group	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+Participant	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+ACC	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
