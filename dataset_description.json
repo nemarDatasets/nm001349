@@ -23,6 +23,9 @@
   ],
   "Version": "1.0.0",
   "EthicsApprovals": [
-    "exempt: redistributed public open-access archival dataset (10.17632/x92jnbnj7c); upstream deposit and associated documentation do not report a specific ethics committee protocol identifier"
+    "Ethics review and participant consent are not documented in the Mendeley source archive; see the associated article doi:10.1017/S0142716424000262."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1017/S0142716424000262"
   ]
 }
