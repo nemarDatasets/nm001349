@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001349-blue)](https://doi.org/10.82901/nemar.nm001349)
+
 # ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)
 
 Source: https://data.mendeley.com/datasets/x92jnbnj7c/1 (DOI 10.17632/x92jnbnj7c, License CC-BY-4.0)
