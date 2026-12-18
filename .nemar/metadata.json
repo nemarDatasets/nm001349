@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)",
-  "description": "EEG dataset investigating ERP neural correlates of the interpreter advantage in coordination, as studied in interpreting students. This BIDS conversion includes 3 participants from the Mendeley Data source archive, recorded during an auditory/visual dual-task paradigm. Task conditions are encoded in the BIDS task-* filenames.",
+  "description": "EEG dataset from a study of event-related potential (ERP) correlates of the interpreter advantage in coordination, in which interpreting students performed auditory/visual dual-task conditions. This BIDS conversion contains recordings from 3 participants, redistributed from a Mendeley Data deposit. Task conditions are encoded in the BIDS task-* filenames.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -70,5 +70,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9f189cf9a936dc16eef37a0e7e3e08200257258e4021e89bde214015aded91c5"
+  "source_hash": "395f42e9ead9877be6fd5447913644e6810da964784c776bb4d2e8ba4e5d846e"
 }
