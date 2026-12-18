@@ -1,10 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)",
+  "description": "EEG dataset investigating ERP neural correlates of the interpreter advantage in coordination, as studied in interpreting students. This BIDS conversion includes 3 participants from the Mendeley Data source archive, recorded during an auditory/visual dual-task paradigm. Task conditions are encoded in the BIDS task-* filenames.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Zhong, Fei": {},
-    "Dong, Yanping": {}
+    "Zhong, Fei": {
+      "orcid": "0000-0002-7351-4171"
+    },
+    "Dong, Yanping": {
+      "orcid": "0000-0002-9306-0461"
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "interpreting"
+    },
+    {
+      "term": "dual-task coordination"
+    },
+    {
+      "term": "bilingualism"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/x92jnbnj7c",
@@ -20,16 +45,18 @@
       "identifier": "https://nemar.org/dataset/nm001349",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1017/S0142716424000262",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "ERP Neural Correlates of the Interpreter Advantage in Coordination (final version with author information)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "464 MB (981 files)"
   ],
@@ -40,25 +67,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains event-related potential (ERP) EEG recordings examining neural correlates of the interpreter advantage in coordination. It is a BIDS-formatted redistribution of a public Mendeley Data deposit and includes recordings from 3 subjects, about 0.11 hours in total.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "interpreting"
-    },
-    {
-      "term": "coordination"
-    },
-    {
-      "term": "interpreter advantage"
-    }
-  ],
-  "source_hash": "b9d51aba2225ce4f7ac6bfbae622ee4981881fadf4a8a7a52d0d54a90307a4b9"
+  "source_hash": "9f189cf9a936dc16eef37a0e7e3e08200257258e4021e89bde214015aded91c5"
 }
